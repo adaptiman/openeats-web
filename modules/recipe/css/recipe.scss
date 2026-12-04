@@ -118,6 +118,17 @@
         text-align: center;
       }
     }
+    .qr-code {
+      margin: 15px 0;
+      text-align: center;
+      svg {
+        width: 140px;
+        height: 140px;
+      }
+      p {
+        font-size: 12px;
+      }
+    }
     .clear {
       clear: left;
       height: 0;

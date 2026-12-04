@@ -176,5 +176,6 @@
   "recipe.calories": "Calorías",
   "recipe.carbs": "Carbohidratos",
   "recipe.fiber": "Fibra",
-  "recipe.net_carbs": "Carbohidratos netos"
+  "recipe.net_carbs": "Carbohidratos netos",
+  "recipe.qr_code": "Escanea para abrir esta receta"
 }

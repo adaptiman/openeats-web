@@ -177,5 +177,6 @@
   "recipe.calories": "Kalorien",
   "recipe.carbs": "Kohlenhydrate",
   "recipe.fiber": "Ballaststoffe",
-  "recipe.net_carbs": "Netto-Kohlenhydrate"
+  "recipe.net_carbs": "Netto-Kohlenhydrate",
+  "recipe.qr_code": "Scannen, um dieses Rezept zu öffnen"
 }

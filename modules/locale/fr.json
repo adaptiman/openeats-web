@@ -177,5 +177,6 @@
   "recipe.calories": "Calories",
   "recipe.carbs": "Glucides",
   "recipe.fiber": "Fibres",
-  "recipe.net_carbs": "Glucides nets"
+  "recipe.net_carbs": "Glucides nets",
+  "recipe.qr_code": "Scannez pour ouvrir cette recette"
 }

@@ -12,6 +12,7 @@ import RecipeFooter from './RecipeFooter'
 import IngredientButtons from './IngredientButtons'
 import InfoPanel from './InfoPanel'
 import NutritionPanel from './NutritionPanel'
+import RecipeQRCode from './RecipeQRCode'
 
 require("./../css/recipe.scss");
 
@@ -64,6 +65,7 @@ class RecipeScheme extends React.Component {
                   fiber={ this.props.fiber }
                   netCarbs={ this.props.net_carbs }
                 />
+                <RecipeQRCode slug={ this.props.slug } />
               </div>
               <div className="col-sm-5 col-sm-pull-7 col-xs-12">
                 <h4>{ formatMessage(messages.ingredients) }</h4>

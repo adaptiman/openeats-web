@@ -177,5 +177,6 @@
   "recipe.calories": "Calories",
   "recipe.carbs": "Carbs",
   "recipe.fiber": "Fiber",
-  "recipe.net_carbs": "Net carbs"
+  "recipe.net_carbs": "Net carbs",
+  "recipe.qr_code": "Scan to open this recipe"
 }
