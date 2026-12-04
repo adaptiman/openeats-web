@@ -11,6 +11,7 @@ import bindIndexToActionCreators from '../../common/bindIndexToActionCreators'
 import history from '../../common/history'
 import authCheckRedirect from '../../common/authCheckRedirect'
 import documentTitle from '../../common/documentTitle'
+import canEdit from '../../recipe/utilities/canEdit'
 
 import Loading from '../../base/components/Loading'
 import RecipeForm from '../components/RecipeForm'
@@ -56,7 +57,7 @@ class From extends React.Component {
     let slug = this.props.match.params.recipe || '';
     let selectForm = form.find(t => t.slug === slug);
     if (selectForm) {
-      if (user !== null && (slug === '' || user.id === selectForm.author)) {
+      if (user !== null && (slug === '' || canEdit(user, selectForm.author))) {
         documentTitle(selectForm.title);
         return (
           <RecipeForm

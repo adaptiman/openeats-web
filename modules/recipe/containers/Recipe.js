@@ -11,6 +11,7 @@ import * as RecipeItemActions from '../actions/RecipeItemActions'
 import * as MenuItemActions from '../../menu/actions/MenuItemActions'
 import bindIndexToActionCreators from '../../common/bindIndexToActionCreators'
 import documentTitle from '../../common/documentTitle'
+import canEdit from '../utilities/canEdit'
 import {fetchRecipeList} from "../../menu/actions/RecipeListActions";
 import {menuItemValidation} from "../../menu/actions/validation";
 
@@ -46,7 +47,7 @@ class Recipe extends React.Component {
     let { showItemModal } = this.state;
     let data = recipes.find(t => t.slug === match.params.recipe);
     if (data) {
-      let showEditLink = (user !== null && user.id === data.author);
+      let showEditLink = canEdit(user, data.author);
       documentTitle(data.title);
       return (
         <div>
